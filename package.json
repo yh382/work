@@ -1,0 +1,26 @@
+{
+  "name": "personal-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive personal portfolio website with dark theme and interactive animations",
+  "main": "index.html",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node live-server.js",
+    "install-deps": "npm install chokidar"
+  },
+  "keywords": [
+    "portfolio",
+    "personal-website",
+    "dark-theme",
+    "responsive",
+    "modern"
+  ],
+  "author": "Yujie Huang",
+  "license": "MIT",
+  "devDependencies": {
+    "chokidar": "^3.5.3"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
